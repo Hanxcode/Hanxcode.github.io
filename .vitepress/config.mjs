@@ -85,6 +85,7 @@ const baseVitePressConfig = {
     // activeMatch 用于在访问子页面时保持对应导航项的高亮状态
     nav: [
       { text: '<strong>后端</strong>', link: '/backend/首页.md', activeMatch: '/backend/' },
+      { text: '<strong>前端模块</strong>', link: '/frontend/', activeMatch: '/frontend/' },
       { text: '<strong>agent</strong>', link: '/agent/', activeMatch: '/agent/' },
       { text: '<strong>关于我</strong>', link: '/about/', activeMatch: '/about/' },
       { text: '<strong>友情链接</strong>', link: '/friends/', activeMatch: '/friends/' },
@@ -147,6 +148,24 @@ const sidebarConfigs = [
     basePath: '/backend/',      // 侧边栏链接的基础路径
     resolvePath: '/backend/',   // 解析路径
     rootGroupText: '后端学习笔记', // 侧边栏根分组标题
+    manualSortFileNameByPriority: ['JavaSE', 'Web后端', '构建工具', '数据库', '项目部署'],
+    removePrefixAfterOrdering: true,
+    prefixSeparator: '.',
+  },
+  {
+    documentRootPath: '',
+    scanStartPath: 'frontend',
+    basePath: '/frontend/',
+    resolvePath: '/frontend/',
+    rootGroupText: '前端学习笔记',
+    manualSortFileNameByPriority: [
+      '基础',
+      'Vue',
+      '实战',
+      'Vue3.md',
+      'Web前端开发（Vue工程化）.md',
+      'Web前端开发（ElementPlus）.md',
+    ],
     removePrefixAfterOrdering: true,
     prefixSeparator: '.',
   },
