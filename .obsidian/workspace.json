@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "agent/RAG.md",
+                "file": "backend/DDD/DDD - 概念理论.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "RAG"
+              "title": "DDD - 概念理论"
             }
           }
         ]
@@ -189,6 +189,11 @@
   },
   "active": "cf8d2ee8bfa97fc1",
   "lastOpenFiles": [
+    "agent/RAG.md",
+    "backend/DDD/DDD - 概念理论.md",
+    "backend/DDD",
+    "未命名.md",
+    "2026-11-22.md",
     "agent/LangGraph.md",
     "agent/index.md",
     "agent/LangChain.md",
@@ -220,21 +225,16 @@
     "backend/java/redis/Redis数据库.md",
     "backend/java/JavaSE/JavaIO/IO流——黑马程序员.md",
     "agent/LangGraph",
-    "2026-11-22.md",
-    "未命名.md",
     "backend/java/redis/Redis数据库.assets",
     "backend/java/redis",
     "backend/java/JavaSE/多线程与反射",
     "backend/java/JavaWeb/前端/Web前端.md",
     "backend/java/JavaWeb/前端/Vue3.md",
     "backend/java/JavaWeb/Web项目部署/Web项目部署（Linux）.md",
-    "backend/java/JavaWeb/Web项目部署/Web项目部署（Linux）.assets",
     "backend/java/JavaWeb/Web项目部署/Web项目部署（Docker）.md",
     "backend/java/JavaWeb/后端/数据库.md",
     "backend/java/JavaWeb/后端/Web基础.md",
     "backend/java/JavaWeb/后端/Maven.md",
-    "backend/java/JavaWeb/Web后端开发/后端Web进阶（SpringBoot原理）.md",
-    "backend/java/JavaWeb/Web后端开发/后端Web进阶（AOP）.md",
     "未命名.canvas"
   ]
 }
