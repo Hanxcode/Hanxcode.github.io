@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "backend/DDD/DDD - 概念理论.md",
+                "file": "backend/Python/爬虫.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DDD - 概念理论"
+              "title": "爬虫"
             }
           }
         ]
@@ -189,19 +189,23 @@
   },
   "active": "cf8d2ee8bfa97fc1",
   "lastOpenFiles": [
-    "frontend/Web后端开发/Web后端实战.assets/前后端分离开发流程.png",
-    "frontend/Web后端开发/Web后端实战.assets/前后端分离开发.png",
+    "backend/Python/AI应用.md",
+    "backend/Python/数据分析.md",
+    "backend/Python/爬虫.md",
+    "backend/java/JavaSE/数据结构（Java版）.md",
+    "backend/java/构建工具/Web后端开发（Maven高级）.assets/私服2.png",
+    "backend/java/构建工具/Web后端开发（Maven高级）.assets/私服4.png",
+    "backend/java/构建工具/Web后端开发（Maven高级）.assets/私服5.png",
+    "backend/java/项目部署/Web项目部署（Docker）.assets/image-20260503153948592.png",
+    "backend/java/项目部署/Web项目部署（Docker）.assets/常见命令.png",
+    "backend/java/构建工具/Web后端开发（Maven高级）.assets/继承2.png",
+    "backend/java/构建工具/Web后端开发（Maven高级）.assets/继承1.png",
+    "backend/java/构建工具/Web后端开发（Maven高级）.assets/分模块开发与设计1.png",
+    "backend/java/构建工具/Web后端开发（Maven高级）.assets/版本锁定2.png",
+    "backend/java/构建工具/Web后端开发（Maven高级）.assets/版本锁定1.png",
+    "backend/DDD/DDD - 概念理论.md",
     "frontend/Web后端开发/Web后端实战.assets",
     "frontend/Web后端开发",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/介绍1.png",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/介绍2.png",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/Vue工程化.png",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/Vue9.png",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/Vue8.png",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/Vue7.png",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/Vue6.png",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/Vue4.png",
-    "frontend/Vue/Web前端开发（Vue工程化）.assets/Vue5.png",
     "frontend/Vue/Web前端开发（Vue工程化）.assets",
     "backend/java/项目部署/Web项目部署（Linux）.assets",
     "backend/java/项目部署/Web项目部署（Docker）.assets",
@@ -210,10 +214,8 @@
     "backend/java/数据库/数据库.assets",
     "backend/java/数据库/Redis数据库.assets",
     "backend/java/Web后端/后端Web进阶（SpringBoot原理）.assets",
-    "backend/java/JavaSE/数据结构（Java版）.md",
     "frontend/index.md",
     "agent/RAG.md",
-    "backend/DDD/DDD - 概念理论.md",
     "未命名.md",
     "2026-11-22.md",
     "agent/LangGraph.md",
@@ -233,8 +235,6 @@
     "backend/java/JavaSE/JavaIO/IO流——黑马程序员.md",
     "backend/java/JavaWeb/前端/Web前端.md",
     "backend/java/JavaWeb/前端/Vue3.md",
-    "backend/java/JavaWeb/Web项目部署/Web项目部署（Linux）.md",
-    "backend/java/JavaWeb/Web项目部署/Web项目部署（Docker）.md",
     "未命名.canvas"
   ]
 }
